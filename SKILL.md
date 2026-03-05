@@ -52,6 +52,7 @@ Add custom icons as needed by extending the `svgIcons` object.
 ### Step 3: Create HTML slides
 
 Create one HTML file per slide following the light theme design system. See:
+- [references/design-philosophy.md](references/design-philosophy.md) for design principles, visual balance, anti-patterns (**반드시 먼저 읽을 것**)
 - [references/design-system.md](references/design-system.md) for colors, typography, layout rules
 - [references/html-patterns.md](references/html-patterns.md) for HTML template patterns per slide type
 
