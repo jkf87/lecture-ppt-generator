@@ -1,0 +1,11 @@
+{
+  "name": "lecture-ppt-generator",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Dependencies for lecture-ppt-generator skill (html2pptx pipeline)",
+  "dependencies": {
+    "pptxgenjs": "^3.12.0",
+    "playwright": "^1.40.0",
+    "sharp": "^0.33.0"
+  }
+}
